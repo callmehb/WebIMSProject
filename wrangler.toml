@@ -1,0 +1,4 @@
+name = "mapstack-frontend"
+compatibility_flags = ["nodejs_compat"]
+compatibility_date = "2025-05-01"
+pages_build_output_dir = ".vercel/output/static"
